@@ -1,0 +1,36 @@
+/* tous les css */
+body{
+	background: url('images/presentation.jpeg');
+	font-family: "Bookman Old Style";
+}
+
+h1, p{
+	text-align: center;
+}
+
+.auteur{
+	text-align: right;
+	font-style: italic;
+}
+
+.lien:link{
+	font-weight: bold;
+	color: salmon;
+}
+
+.lien:visited{
+	font-weight: bold;
+	color: purple;
+}
+
+.nav{
+	text-indent: 20px;
+}
+
+#titre{
+	font-size: 35px;
+}
+
+#regle{
+	font-size: 28px;
+}
